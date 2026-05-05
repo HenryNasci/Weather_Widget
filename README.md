@@ -4,7 +4,7 @@ A modern weather application built with **React (Vite)** that fetches real-time 
 
 ## Preview
 
-> Add screenshots or a GIF here
+![Weather App Demo](./Demo/Demo.gif)
 
 ## Features
 
