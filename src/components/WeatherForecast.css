@@ -1,0 +1,36 @@
+.forecast-container{
+  display:flex;
+  width: 100%;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.forecast-title{
+  font-weight:bold;
+  font-size:30px;
+  margin-bottom: 0px;
+}
+
+.forecast-card{
+  background:rgb(12, 115, 175);
+  border-radius:12px;
+  padding:15px;
+  width: 14%;
+  text-align:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.forecast-card img{
+  width:60px;
+}
+
+.temp-main{
+  font-size:20px;
+  font-weight:bold;
+}
+
+.temp-range{
+  font-size:14px;
+}

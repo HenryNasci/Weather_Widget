@@ -1,0 +1,29 @@
+.card { 
+    background-color: rgb(12, 115, 175);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.like-btn {
+    width: 15%;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.feelsLike {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: -30px;
+}

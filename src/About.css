@@ -1,0 +1,19 @@
+.about-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 60%;
+  margin: 0 auto;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.about-photo {
+
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
